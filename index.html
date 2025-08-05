@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width. intitial-scale=1.0">
+        <title>Joseph's Portfolio Website</title>
+        <link rel="stylesheet"        
+        href="https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css">
+        <link rel="stylesheet" 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css" 
+        integrity="sha256-46qynGAkLSFpVbEBog43gvNhfrOj+BmwXdxFgVK/Kvc=" crossorigin="anonymous" />  
+        
+        <!-- Fonts -->
+        <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro:400,900|Source+Sans+Pro:300,900&display=swap"
+         rel="stylesheet">
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <img src="placeholder.png" alt="">
+            </div>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">My Services</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About me</a></li>
+                    <li class="nav__item"><a href="#work" class="nav__link">My Work</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Intro -->
+        <section class="intro" id="home">
+            <h1 class="section__title section__title--intro">
+                Hi, I'm <strong>Joseph Tadros</strong>
+            </h1>
+            <p class="section__subtitle section__subtitle--intro">Computer Science Student</p>
+            <img src="placeholder.png" class="intro__img">
+        </section>
+
+            <!-- Services -->
+            <section class="my-services" id="services">
+                <h2 class="section__title section__title--services">What I Do</h2>
+                <div class="services">                
+                    <div class="service">
+                        <h3>Data Science</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+                            nisi ut aliquip ex ea commodo consequat.</p>
+                    </div> <!-- / service -->
+
+                    <div class="service">
+                        <h3>Software Developement</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do 
+                            eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+                            nisi ut aliquip ex ea commodo consequat.</p>
+                    </div> <!-- / service -->
+
+                    <div class="service">
+                        <h3>Geomatics & GIS</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do 
+                            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut 
+                            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                             nisi ut aliquip ex ea commodo consequat.</p>
+                    </div> <!-- / service -->
+
+                </div> <!-- / services-->
+                <a href="#work" class="btn">My Work</a>
+            </section>
+
+            <!-- About Me -->
+            <section class="about-me" id="about">
+                <h2 class="section__title section__title--about">Who I am</h2>
+                <p class="section__subtitle section__subtitle--about">What I'm All About</p>
+                
+                <div class="about-me__body">
+                    <p>I'm Joseph, a driven Computer Science student with a specialization in 
+                        Data Science and passion for GIS. I love exploring data of all kinds
+                        and learning about how it shapes the world around us. I'm always taking
+                        active roles in team settings and encouraging others around me to push themselves 
+                        further, and I hope to leverage my technical skills and ambitious mindset
+                        to forge a path in the world of Geomatics and Spatial Data. </p>
+                    <p>Outside of the technical realm, I'm always trying to learn more, especially in areas 
+                        like Statistics and Geography. I love getting lost in music and exploring all kinds of 
+                        genres I haven't heard before, as well as playing different instruments like the guitar.
+                        I spend lots of my time outdoors, whether it be hiking, camping, fishing, biking, or skiing.
+                        I also love volunteering my time for other s benefit, and have been fortunate enough
+                        to spend time in each of the past three summers participating in community aid
+                        initiatives in Namibia and Zimbabwe. 
+                    </p>
+                </div>
+
+                <img src="kinglear.webp" alt="" class="about-me__img">
+            </section>
+
+            <!-- My Work -->
+            <section class="my-work" id="work">
+                <h2 class="section__title section__title--work">My work</h2>
+                <p class="section__subtitle section__subtitle--work">A collection of projects I've developed</p>
+
+                <div class="portfolio">
+                    <!-- Portfolio item 1 ~ Playlist Generator-->
+                    <a href="playlistgen.html" class="portfolio__item">
+                        <img src="placeholder.png" alt="" class="portfolio__img">
+                    </a>
+
+                    <!-- Portfolio item 2 ~ Bike Lane Analysis-->
+                    <a href="bikelane.html" class="portfolio__item">
+                        <img src="placeholder.png" alt="" class="portfolio__img">
+                    </a>
+
+                    <!-- Portfolio item 3 ~ FreshLens Recipe Generator-->
+                    <a href="freshlens.html" class="portfolio__item">
+                        <img src="placeholder.png" alt="" class="portfolio__img">
+                    </a>
+
+                    <!-- Portfolio item 4 -->
+                    <!-- <a href="portfolio-item.html" class="portfolio__item">
+                        <img src="placeholder.png" alt="" class="portfolio__img">
+                    </a> -->
+
+                    <!-- Portfolio item 5 -->
+                    <!-- <a href="portfolio-item.html" class="portfolio__item">
+                        <img src="placeholder.png" alt="" class="portfolio__img">
+                    </a> -->
+
+                    <!-- Portfolio item 6 -->
+                    <!-- <a href="portfolio-item.html" class="portfolio__item">
+                        <img src="placeholder.png" alt="" class="portfolio__img">
+                    </a> -->
+
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <a href="mailto:josephtadros22@gmail.com" class="footer__link">josephtadros22@gmail.com</a>
+                <ul class="social-list">
+
+                    <!-- GitHub -->
+                    <li class="social-list__item"><a class="social-list__link" 
+                        href="https://github.com/tadroscodes"><i class="fab fa-github"></i></a></li>
+                    <!-- LinkedIn -->
+                    <li class="social-list__item"><a class="social-list__link"
+                    href="https://linkedin.com/in/josephtadroscs/"><i class="fab fa-linkedin"></i></a></li>
+                    
+                    <!-- Instagram -->
+                    <li class="social-list__item"><a class="social-list__link"
+                    href="https://instagram.com"><i class="fab fa-instagram"></i></a></li>
+                
+                </ul>
+            </footer>
+
+            <script src="index.js"></script>
+    </body>
+<html>

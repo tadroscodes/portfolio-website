@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width. intitial-scale=1.0">
+        <title>Joseph's Portfolio Website</title>
+        <link rel="stylesheet"        
+        href="https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css">
+        <link rel="stylesheet" 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css" 
+        integrity="sha256-46qynGAkLSFpVbEBog43gvNhfrOj+BmwXdxFgVK/Kvc=" crossorigin="anonymous" />  
+        
+        <!-- Fonts -->
+        <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro:400,900|Source+Sans+Pro:300,900&display=swap"
+         rel="stylesheet">
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <img src="placeholder.png" alt="">
+            </div>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="index.html#services" class="nav__link">My Services</a></li>
+                    <li class="nav__item"><a href="index.html#about" class="nav__link">About me</a></li>
+                    <li class="nav__item"><a href="index.html#work" class="nav__link">My Work</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Intro -->
+        <section class="intro" id="home">
+            <h1 class="section__title section__title--intro">
+                FreshLens <strong>AI Powered Recipe Generator</strong>
+            </h1>
+            <p class="section__subtitle section__subtitle--intro">Javascript // React // Google Gemma API</p>
+            <img src="placeholder.png" alt="" class="intro__img">
+        </section>
+
+        <div class="portfolio-item-individual">
+            <p>In this project, I developed a playlist generator using Python and the Spotify API. 
+                Users can input their favorite artists and genres, and the program will create a playlist 
+                tailored to exactly what the user wants, directly in their Spotify account. The project integrates Spotify’s 
+                 API to search for tracks, retrieve recommendations, and directly add songs to the user's account, 
+                 creating a smooth and easy music discovery experience. </p>
+            <img src="spotify-android-storyline.jpg.webp" alt="" >
+            <p>My playlist generator was a great way for me to combine my passions for music and project developement,
+                in a way that solves a problem that I and many others have faced; not knowing what to listen to. The result is an application that I'm
+                genuinely passionate about, which was also a great introduction to using tools like APIs and OAuth for user authentication.
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <a href="mailto:josephtadros22@gmail.com" class="footer__link">josephtadros22@gmail.com</a>
+            <ul class="social-list">
+
+                <!-- GitHub -->
+                <li class="social-list__item"><a class="social-list__link" 
+                    href="https://github.com/tadroscodes"><i class="fab fa-github"></i></a></li>
+                <!-- LinkedIn -->
+                <li class="social-list__item"><a class="social-list__link"
+                href="https://linkedin.com/in/josephtadroscs/"><i class="fab fa-linkedin"></i></a></li>
+                
+                <!-- Instagram -->
+                <li class="social-list__item"><a class="social-list__link"
+                href="https://instagram.com"><i class="fab fa-instagram"></i></a></li>
+            
+            </ul>
+        </footer>
+
+        <script src="index.js"></script>
+    </body>
+<html>
